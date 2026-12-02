@@ -2,6 +2,11 @@
 
 ### Frontend Developer · React · Next.js · TypeScript
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
 I build responsive web applications and reusable interfaces with React, Next.js, and TypeScript. I have 6+ years of web development experience, including enterprise application work supporting Amgen through Tata Consultancy Services.
 
 I am open to Frontend Developer, Frontend Engineer, and React Developer opportunities.
